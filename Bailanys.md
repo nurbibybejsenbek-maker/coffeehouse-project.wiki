@@ -1,13 +1,20 @@
-# Байланыс
+# Байланыс және қолжетімділік
 
-Репозиторий: https://github.com/nurbibybejsenbek-maker/coffeehouse-project
+Репозиторий ашық. Оқу үшін кірудің қажеті жоқ. Жазу үшін иесі GitHub логинімен шақырады: Settings, Collaborators. Рөл Write.
 
-Issues: https://github.com/nurbibybejsenbek-maker/coffeehouse-project/issues
+| Не | Сілтеме |
+| --- | --- |
+| Код | https://github.com/nurbibybejsenbek-maker/coffeehouse-project |
+| 15 зертхана | [laborotories](https://github.com/nurbibybejsenbek-maker/coffeehouse-project/tree/main/laborotories) |
+| Issues | https://github.com/nurbibybejsenbek-maker/coffeehouse-project/issues |
+| Actions | https://github.com/nurbibybejsenbek-maker/coffeehouse-project/actions |
+| Wiki | https://github.com/nurbibybejsenbek-maker/coffeehouse-project/wiki |
+| Projects | https://github.com/users/nurbibybejsenbek-maker/projects/6/views/1?layout=board |
+| Канбан | https://nurbibybejsenbek-maker.github.io/coffeehouse-project/kanban/#board |
+| Беттер | https://nurbibybejsenbek-maker.github.io/coffeehouse-project/ |
 
-Actions: https://github.com/nurbibybejsenbek-maker/coffeehouse-project/actions
+Қосылған логиндер: `nurbibybejsenbek-maker`, `Eleonoranr`, `estemesnazgul-debug`, `mukhamedzhanovali2002-ops`. Рөлдері [[Komanda]] бетінде.
 
-Бет: https://nurbibybejsenbek-maker.github.io/coffeehouse-project/wiki/
+Өнім иесінің аты бекітілмеген. Жеке пошта осы бетке жазылмайды. UAT сынақ поштасы: guest-uat@example.test.
 
-Рөлдер: [[Komanda]]
-
-Өнім иесінің аты бекітілмеген. Жеке пошта хабарламасы үшін қолданылмайды. Сынақ пошта: guest-uat@example.test.
+Құпия сөз, токен және төлем кілті уикиде жоқ.

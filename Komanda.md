@@ -1,10 +1,14 @@
 # Команда
 
-| Адам | Рөл | Не үшін жауап береді |
-| --- | --- | --- |
-| Мұхамеджан Әли | PM | Мерзім, бір бет, спонсор |
-| Естемес Назгүл | QA | UAT, ақау, өтпеген сценарий |
-| Жаукарбекова Элеонора | BA / frontend | Мәтін, үш тіл, story map |
-| Бейсенбек Нұрбибі | SA / backend | API, схема, CI, кері қайтару |
+Төрт адам. Өнім иесінің аты бекітілмеген.
 
-Өнім иесінің аты бекітілмеген. Сынақ пошта: guest-uat@example.test.
+| Адам | Рөл | GitHub | Неге жауап береді |
+| --- | --- | --- | --- |
+| Мұхамеджан Әли | Project Manager | [mukhamedzhanovali2002-ops](https://github.com/mukhamedzhanovali2002-ops) | Мерзім, RAID, бір бет, спонсор мәтіні, қорғау уақыты |
+| Естемес Назгүл | QA Engineer | [estemesnazgul-debug](https://github.com/estemesnazgul-debug) | UAT, өтпеген сценарий, екі спринт метрикасы, callback қабылдауы |
+| Жаукарбекова Элеонора | BA / frontend | [Eleonoranr](https://github.com/Eleonoranr) | Story map, мәзір, себет, үш тіл, пікір мәтіні |
+| Бейсенбек Нұрбибі | SA / backend | [nurbibybejsenbek-maker](https://github.com/nurbibybejsenbek-maker) | API, схема, ADR салдары, Монте-Карло саны, CI |
+
+Қазан симуляциясын қайта жазбау керек: ол жазбада Назгүл PM болып тұр, қатысушы үшеу. Қазіргі рөл осы кесте.
+
+Әр ЛЗ-ның жауаптысы: [[15-LZ]].
